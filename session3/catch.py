@@ -17,6 +17,7 @@ missed = 0
 font = pygame.font.SysFont(None, 40)
 
 running = True
+
 while running:
     # EVENTS
     for event in pygame.event.get():
